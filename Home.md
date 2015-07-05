@@ -1,3 +1,3 @@
 Welcome to the Jycraft wiki!
 
-- [Future Home Page|FutureHomePage]
+- [[Future Home Page|FutureHomePage]]
